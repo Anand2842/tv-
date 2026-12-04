@@ -1,0 +1,117 @@
+{
+  "database": "OpenAlex",
+  "date": "2026-10-28",
+  "query": {
+    "search": "rice blast forecasting weather remote sensing",
+    "per-page": 15,
+    "filter": "to_publication_date:2026-10-28"
+  },
+  "total_matches": 1094,
+  "records": [
+    {
+      "title": "Remote sensing-based estimation of rice yields using various models: A critical review",
+      "year": 2021,
+      "doi": "https://doi.org/10.1080/10095020.2021.1936656",
+      "url": "https://openalex.org/W3198696756",
+      "cited_by_count": 109
+    },
+    {
+      "title": "Monitoring the Rice Panicle Blast Control Period Based on UAV Multispectral Remote Sensing and Machine Learning",
+      "year": 2023,
+      "doi": "https://doi.org/10.3390/land12020469",
+      "url": "https://openalex.org/W4320729059",
+      "cited_by_count": 14
+    },
+    {
+      "title": "Development of an Application for Rice Cultivation: Weather Forecasting System and Crop Variety Selection",
+      "year": 2025,
+      "doi": "https://doi.org/10.69650/ahstr.2025.3364",
+      "url": "https://openalex.org/W4411429500",
+      "cited_by_count": 0
+    },
+    {
+      "title": "Remote Sensing Monitoring of Rice Diseases and Pests from Different Data Sources: A Review",
+      "year": 2023,
+      "doi": "https://doi.org/10.3390/agronomy13071851",
+      "url": "https://openalex.org/W4384341504",
+      "cited_by_count": 65
+    },
+    {
+      "title": "Remote Sensing of Diseases",
+      "year": 2020,
+      "doi": "https://doi.org/10.1146/annurev-phyto-010820-012832",
+      "url": "https://openalex.org/W3080908680",
+      "cited_by_count": 115
+    },
+    {
+      "title": "Spatial Analysis of Rice Blast in China at Three Different Scales",
+      "year": 2018,
+      "doi": "https://doi.org/10.1094/phyto-01-18-0006-r",
+      "url": "https://openalex.org/W2803966119",
+      "cited_by_count": 18
+    },
+    {
+      "title": "The potential of remote sensing and artificial intelligence as tools to improve the resilience of agriculture production systems",
+      "year": 2020,
+      "doi": "https://doi.org/10.1016/j.copbio.2020.09.003",
+      "url": "https://openalex.org/W3092075612",
+      "cited_by_count": 456
+    },
+    {
+      "title": "Early Detection of Rice Leaf Blast Disease Using Unmanned Aerial Vehicle Remote Sensing: A Novel Approach Integrating a New Spectral Vegetation Index and Machine Learning",
+      "year": 2024,
+      "doi": "https://doi.org/10.3390/agronomy14030602",
+      "url": "https://openalex.org/W4392913290",
+      "cited_by_count": 29
+    },
+    {
+      "title": "Exploring the Impact of Drone Remote Sensing Technology on Rice Productivity.",
+      "year": 2024,
+      "doi": "https://doi.org/10.61173/w4es3c68",
+      "url": "https://openalex.org/W7125605674",
+      "cited_by_count": 0
+    },
+    {
+      "title": "The Application of Hyperspectral Remote Sensing Imagery (HRSI) for Weed Detection Analysis in Rice Fields: A Review",
+      "year": 2022,
+      "doi": "https://doi.org/10.3390/app12052570",
+      "url": "https://openalex.org/W4214668067",
+      "cited_by_count": 54
+    },
+    {
+      "title": "Exploring the Impact of Drone Remote Sensing Technology on Rice Productivity",
+      "year": 2024,
+      "doi": "https://doi.org/10.61173/dspq9204",
+      "url": "https://openalex.org/W4399393095",
+      "cited_by_count": 0
+    },
+    {
+      "title": "Ensuring Agricultural Sustainability through Remote Sensing in the Era of Agriculture 5.0",
+      "year": 2021,
+      "doi": "https://doi.org/10.3390/app11135911",
+      "url": "https://openalex.org/W3176731445",
+      "cited_by_count": 216
+    },
+    {
+      "title": "Nanotechnology for Managing Rice Blast Disease: A Comprehensive Review",
+      "year": 2025,
+      "doi": "https://doi.org/10.3390/jnt6030023",
+      "url": "https://openalex.org/W4413668384",
+      "cited_by_count": 2
+    },
+    {
+      "title": "A Web-based Information System for Plant Disease Forecast Based on Weather Data at High Spatial Resolution",
+      "year": 2010,
+      "doi": "https://doi.org/10.5423/ppj.2010.26.1.037",
+      "url": "https://openalex.org/W1998119166",
+      "cited_by_count": 23
+    },
+    {
+      "title": "Remote sensing and its application in agricultural pest management",
+      "year": 2015,
+      "doi": "https://doi.org/10.3126/aej.v16i0.19839",
+      "url": "https://openalex.org/W2416565607",
+      "cited_by_count": 24
+    }
+  ]
+}

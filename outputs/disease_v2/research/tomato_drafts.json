@@ -1,0 +1,107 @@
+{
+  "disclaimer": "Evidence-assisted research notes, not verified data. Missing climatic values, Hindi native review, independent qualified verification and required reviewer details mean all rows remain drafts. Source content can contain obsolete chemicals; no pesticide recommendations have been carried over.",
+  "rows": {
+    "TOM-0676": {
+      "Scientific_Name": "Ralstonia solanacearum species complex",
+      "Category": "Bacterial",
+      "Symptoms": "A previously vigorous plant wilts rapidly; cut lower stem can show brown vascular tissue, with a milky bacterial stream emerging when the cut end is placed in clear water.",
+      "Lookalike_Disease": "Fusarium wilt",
+      "How_To_Distinguish": "Bacterial wilt often progresses rapidly and the cut stem may release milky streams in clear water. Fusarium wilt often starts with lower-leaf yellowing and brown vascular tissue without bacterial streaming. Confirm with a diagnostic laboratory.",
+      "Relative_Humidity": "Not specified in cited source",
+      "Rainfall": "Not specified; high soil moisture favours disease",
+      "Crop_Stage": "Mature plants; stage range requires verification",
+      "Nonchemical_Management": "Use clean transplants and rotate with non-host crops, for example cereals. Remove infected plants and avoid moving contaminated soil or irrigation water.",
+      "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_hortidiseases.html",
+      "Review_Notes": "Needs numerical temperature and RH, rainfall, season and qualified review. Management sanitation should be locally confirmed."
+    },
+    "TOM-0678": {
+      "Scientific_Name": "N/A",
+      "Category": "Physiological",
+      "Cause": "Calcium deficiency in developing fruit",
+      "Symptoms": "A sunken area develops at the blossom end of young fruit and can enlarge as the fruit grows.",
+      "Lookalike_Disease": "Anthracnose fruit rot",
+      "How_To_Distinguish": "Blossom-end rot begins at the blossom end; anthracnose is an infectious fruit rot and can occur elsewhere on fruit. Confirm ambiguous lesions with a local diagnostician.",
+      "Crop_Stage": "Developing fruit",
+      "Source_Link": "https://agritech.tnau.ac.in/horticulture/plant_nutri/tomato_cal.html",
+      "Review_Notes": "The distinguishing comparison needs additional sourced confirmation. Management, temperature, RH, rainfall, season, and qualified review outstanding."
+    },
+    "TOM-0680": {
+      "Scientific_Name": "Alternaria solani",
+      "Category": "Fungal",
+      "Symptoms": "Small black leaf spots enlarge into lesions with concentric bull's-eye rings and may have yellow surrounding tissue. Dark ringed lesions may also develop on fruit and stems.",
+      "Lookalike_Disease": "Late blight",
+      "How_To_Distinguish": "Early blight commonly forms dry, ringed spots on older leaves; late blight typically begins with irregular water-soaked greenish-black patches. Atypical cases require laboratory confirmation.",
+      "Relative_Humidity": "High humidity favours development; numerical threshold not established here",
+      "Rainfall": "Not quantified in cited sources",
+      "Crop_Stage": "Often starts on lower, older leaves; additional stage review needed",
+      "Nonchemical_Management": "Use disease-free seed, remove infected crop debris and rotate with crops outside the solanaceous family.",
+      "Source_Link": "https://agritech.tnau.ac.in/pdf/9.pdf | https://agritech.tnau.ac.in/govt_schemes_services/aas/tomato_ex2.html",
+      "Review_Notes": "Temperature, precise humidity, rainfall, stage and local season still need support and review."
+    },
+    "TOM-0682": {
+      "Scientific_Name": "Fusarium oxysporum f. sp. lycopersici",
+      "Category": "Fungal",
+      "Symptoms": "Lower leaves yellow and wilt, leaf stalks droop, and the vascular tissue inside the stem turns brown. The whole plant may eventually wilt.",
+      "Lookalike_Disease": "Bacterial wilt",
+      "How_To_Distinguish": "Fusarium wilt often starts with yellowing lower leaves and brown stem vessels; bacterial wilt may produce milky streaming from a cut stem placed in clear water. Lab confirmation is recommended.",
+      "Temperature_C": "Around 28°C optimum, as described by TNAU",
+      "Rainfall": "Not quantified; low soil moisture favours disease according to cited TNAU page",
+      "Nonchemical_Management": "Remove infected plants and consider soil solarization and crop rotation as locally advised.",
+      "Source_Link": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_3.html | https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_diseases.html",
+      "Review_Notes": "RH, rainfall quantity, stage, season and qualified review outstanding. 28°C is an optimum cited in TNAU, not an all-purpose threshold."
+    },
+    "TOM-0685": {
+      "Scientific_Name": "Helicoverpa armigera",
+      "Category": "Insect",
+      "Symptoms": "Young larvae feed on tender foliage; larger caterpillars bore round holes in fruit while often leaving the rear part of the body outside.",
+      "Lookalike_Disease": "Tobacco caterpillar fruit injury",
+      "How_To_Distinguish": "Examine the caterpillar or egg mass rather than the hole alone: Helicoverpa eggs are laid singly, while tobacco caterpillar eggs occur in clusters covered with brown hairs. Species identification needs confirmation.",
+      "Crop_Stage": "Flowering through harvest",
+      "Season": "Especially July–November as reported by TNAU; Kharif/Rabi classification varies by locality and requires confirmation",
+      "Nonchemical_Management": "Inspect foliage, flowers and fruit; hand-pick larvae and remove damaged fruit. Consider locally advised marigold trap cropping and pheromone monitoring.",
+      "Source_Link": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_1.html | https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_pest.html",
+      "Review_Notes": "Temperature, humidity, rainfall, local seasonal label, and qualified review outstanding."
+    },
+    "TOM-0689": {
+      "Scientific_Name": "Tomato leaf curl virus complex; exact species requires diagnosis",
+      "Category": "Viral",
+      "Symptoms": "New leaves yellow, curl and crinkle downwards; shortened internodes and extra side shoots give the plant a stunted, bushy appearance. Older leaves may become brittle.",
+      "Lookalike_Disease": "Tomato spotted wilt virus",
+      "How_To_Distinguish": "Leaf curl disease typically gives bushy stunting and severe curling; spotted wilt may show bronze young leaves and rings on fruit. Laboratory diagnosis is needed to distinguish viral infections reliably.",
+      "Crop_Stage": "Seedling to harvest as reported for leaf curl by TNAU",
+      "Nonchemical_Management": "No cure. Limit whitefly vectors using protected nursery and sticky traps; remove infected plants and nearby weed hosts. Select a locally recommended resistant variety where available.",
+      "Source_Link": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_6.html | https://agritech.tnau.ac.in/org_farm/orgfarm_hortidiseases.html | https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_diseases.html",
+      "Review_Notes": "Specific resistance claim, weather values, local season and qualified review outstanding. Distinguish this complex from TOM-0711 before retaining both."
+    },
+    "TOM-0704": {
+      "Scientific_Name": "Spodoptera litura",
+      "Category": "Insect",
+      "Symptoms": "Young larvae feed together and scrape the underside of leaves; older larvae feed on leaves and may make holes in fruit.",
+      "Lookalike_Disease": "Helicoverpa fruit borer",
+      "How_To_Distinguish": "Spodoptera lays clusters of eggs covered in brown hairs and young larvae feed in groups; Helicoverpa eggs are laid singly. Identify the insect, since a fruit hole alone is insufficient.",
+      "Nonchemical_Management": "Inspect foliage; collect and destroy egg masses and larvae. Consider pheromone traps for monitoring, according to local extension advice.",
+      "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_pest.html | https://agritech.tnau.ac.in/crop_protection/tomato/tomato_1.html",
+      "Review_Notes": "Temperature, humidity, rainfall, crop stage, season and qualified review outstanding."
+    },
+    "TOM-0710": {
+      "Scientific_Name": "Tomato spotted wilt virus",
+      "Category": "Viral",
+      "Symptoms": "Young leaves can bronze and develop small dark spots; fruits may develop concentric markings, with alternating red and yellow rings on ripe fruit.",
+      "Lookalike_Disease": "Tomato leaf curl disease",
+      "How_To_Distinguish": "Spotted wilt can cause bronzing and concentric fruit markings; leaf curl is associated with severe curling, short internodes and bushy stunting. Visual symptoms alone do not prove viral identity.",
+      "Nonchemical_Management": "No cure. Reduce thrips vectors through monitoring and locally advised nonchemical controls; remove infected plants and weed hosts, and use a locally suitable resistant variety when available.",
+      "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_hortidiseases.html",
+      "Review_Notes": "Resistance and vector control require local advice. Temperature, humidity, rainfall, crop stage, season and qualified review outstanding."
+    },
+    "TOM-0713": {
+      "Scientific_Name": "Bemisia tabaci",
+      "Category": "Insect",
+      "Symptoms": "Tiny white adults and oval scale-like nymphs feed on foliage; plants may show chlorotic spots, yellowing and downward leaf curling. The insect also transmits tomato leaf curl viruses.",
+      "Lookalike_Disease": "Tomato leaf curl virus infection",
+      "How_To_Distinguish": "Both can cause curling. Inspect leaf undersides for tiny white adults and scale-like nymphs to establish whitefly presence; their presence does not prove a virus infection.",
+      "Nonchemical_Management": "Inspect leaf undersides, monitor adults with yellow sticky traps, remove weed hosts and remove diseased leaf-curl plants.",
+      "Source_Link": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_4.html",
+      "Review_Notes": "Whitefly species requires confirmation rather than assuming all whiteflies are B. tabaci. Temperature, humidity, rainfall, crop stage, season and qualified review outstanding."
+    }
+  }
+}

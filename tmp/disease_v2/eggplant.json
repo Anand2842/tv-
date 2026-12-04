@@ -1,0 +1,87 @@
+{
+ "EGG-0202": {
+  "Symptoms": "Tender shoots wilt after larvae bore inside. Fruit can have holes plugged with caterpillar droppings, and flower buds may drop. The borer larva is pink.",
+  "Lookalike_Disease": "Stem borer",
+  "How_To_Distinguish": "Both can wilt shoots. Shoot-and-fruit borer can also leave frass-plugged holes in fruit and has a pink larva; the stem borer described by TNAU has a creamy-white mature larva. Examine the insect or seek identification.",
+  "Crop_Stage": "Nursery to harvest",
+  "Nonchemical_Management": "Remove and destroy infested shoots and fruit; avoid continuous brinjal cropping and monitor with pheromone traps.",
+  "Source_Link": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insect-veg_brinjal_pest%26disease.html | https://agritech.tnau.ac.in/pdf/faq_bt_brinjal.pdf",
+  "Hindi_Name": "बैंगन का तना और फल छेदक",
+  "Hindi_Symptoms": "इल्ली अंदर घुसकर खाने से कोमल टहनियाँ मुरझाती हैं। फलों के छेद इल्ली की बीट से बंद दिख सकते हैं और फूल की कलियाँ गिर सकती हैं। इल्ली गुलाबी रंग की होती है।",
+  "Hindi_Treatment": "छेद वाली टहनियाँ और फल तोड़कर नष्ट करें। लगातार बैंगन उगाने से बचें और फेरोमोन फंदों से कीट की निगरानी करें।"
+ },
+ "EGG-0203": {
+  "Symptoms": "Adult ash weevils notch leaf margins; grubs feed on roots and affected plants can wilt.",
+  "Lookalike_Disease": "Hadda beetle damage",
+  "How_To_Distinguish": "Ash weevils typically notch leaf edges; hadda beetles scrape leaf tissue leaving a skeleton. Inspect the insect, since feeding signs alone may overlap.",
+  "Nonchemical_Management": "Collect and destroy adult weevils.",
+  "Source_Link": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insect-veg_brinjal_pest%26disease.html",
+  "Hindi_Name": "बैंगन का राखी घुन",
+  "Hindi_Symptoms": "वयस्क घुन पत्तियों के किनारे कुतरते हैं। उनकी सूंडियाँ जड़ें खाती हैं और पौधे मुरझा सकते हैं।",
+  "Hindi_Treatment": "वयस्क घुन चुनकर नष्ट करें।"
+ },
+ "EGG-0204": {
+  "Symptoms": "Leaf lesions start yellowish and angular or irregular, later turning grey-brown; severely affected leaves may fall early.",
+  "Lookalike_Disease": "Phomopsis blight",
+  "How_To_Distinguish": "Cercospora lesions are often angular or irregular and turn grey-brown. Phomopsis can also attack stems and cause sunken fruit spots that merge into rot. Leaf spots alone need expert diagnosis.",
+  "Nonchemical_Management": "Remove and destroy affected plant parts.",
+  "Source_Link": "https://agritech.tnau.ac.in/ta/aas/brinjal.html",
+  "Hindi_Name": "बैंगन का सरकोस्पोरा पत्ती धब्बा",
+  "Hindi_Symptoms": "पत्तियों पर पहले पीले, कोणदार या अनियमित धब्बे बनते हैं। बाद में वे धूसर-भूरे हो जाते हैं। अधिक रोग में पत्तियाँ जल्दी गिर सकती हैं।",
+  "Hindi_Treatment": "रोग से प्रभावित पौधे के हिस्से हटाकर नष्ट करें।"
+ },
+ "EGG-0210": {
+  "Symptoms": "Grubs and adults scrape leaf tissue; leaves become skeletonized and dry. Grubs are yellowish and bear rows of spines.",
+  "Lookalike_Disease": "Ash weevil damage",
+  "How_To_Distinguish": "Hadda beetles scrape the leaf surface and leave a skeleton; ash weevils mainly notch leaf margins. Check for spiny hadda grubs or adult beetles.",
+  "Crop_Stage": "Seedling, vegetative and reproductive stages noted in the DPPQS IPM package",
+  "Nonchemical_Management": "Collect and destroy damaged leaves carrying grubs and egg masses; shake plants to dislodge and collect grubs, pupae and adults. Conserve natural enemies.",
+  "Source_Link": "https://agritech.tnau.ac.in/crop_protection/brinjal/brinjal_4.html | https://agritech.tnau.ac.in/ta/crop_protection/crop_pdf/brinjal.pdf",
+  "Hindi_Name": "बैंगन का हड्डा भृंग",
+  "Hindi_Symptoms": "सूंडी और भृंग पत्ती की हरी सतह खुरचकर खाते हैं। पत्ती की जालीनुमा नसें बचती हैं और पत्ती सूख जाती है। सूंडी पीली और काँटेदार होती है।",
+  "Hindi_Treatment": "अंडों के गुच्छे और सूंडियों वाली पत्तियाँ चुनकर नष्ट करें। पौधा हिलाकर गिरे कीटों को इकट्ठा करके नष्ट करें और खेत के लाभदायक कीटों को बचाएँ।"
+ },
+ "EGG-0219": {
+  "Symptoms": "Leaves become very small and pale, internodes shorten and numerous shoots give a bushy rosette. Flowers may become leaf-like and fruiting is poor or absent.",
+  "Lookalike_Disease": "Mosaic disease",
+  "How_To_Distinguish": "Little leaf commonly has crowded tiny leaves and leaf-like flowers; mosaic more typically has leaf mottling and vein clearing. Field symptoms overlap and diagnostic testing may be needed.",
+  "Nonchemical_Management": "No cure. Reduce leafhopper vector exposure, remove infected plants and solanaceous weed hosts, and use a locally recommended resistant variety if available.",
+  "Source_Link": "https://agritech.tnau.ac.in/govt_schemes_services/aas/brinjal_ex.html | https://agritech.tnau.ac.in/crop_protection/brinjal/brinjal_6.html | https://agritech.tnau.ac.in/org_farm/IPM%20Booklet%20for%20OF-Dr.P.D.pdf",
+  "Hindi_Name": "बैंगन का छोटी पत्ती रोग",
+  "Hindi_Symptoms": "पत्तियाँ बहुत छोटी और हल्की हो जाती हैं। गाँठों के बीच की दूरी घटती है और बहुत सी छोटी शाखाएँ निकलने से पौधा झाड़ीनुमा दिखता है। फूल पत्तियों जैसे बन सकते हैं और फल कम या बिल्कुल नहीं लगते।",
+  "Hindi_Treatment": "इस रोग का इलाज नहीं है। पत्ती फुदके जैसे रोग फैलाने वाले कीटों का संपर्क कम करें, रोगी पौधे और आसपास के बैंगन कुल के खरपतवार हटाएँ। उपलब्ध हो तो स्थानीय सलाह के अनुसार प्रतिरोधी किस्म लगाएँ।"
+ },
+ "EGG-0221": {
+  "Symptoms": "Small oval insects covered with white wax gather on leaf undersides and tender shoots, suck sap and produce sticky honeydew on which black sooty mould can grow.",
+  "Lookalike_Disease": "Whitefly infestation",
+  "How_To_Distinguish": "Mealybugs form white waxy clusters on leaf undersides and shoots; whitefly adults are tiny white-winged insects. Examine the insects rather than relying on yellow leaves alone.",
+  "Nonchemical_Management": "Remove severely infested plants to reduce spread, as advised by TNAU.",
+  "Source_Link": "https://agritech.tnau.ac.in/ta/aas/brinjal.html | https://agritech.tnau.ac.in/crop_protection/tomato/tomato_4.html",
+  "Hindi_Name": "बैंगन का मिलीबग",
+  "Hindi_Symptoms": "सफेद मोम से ढके छोटे अंडाकार कीट पत्तियों के नीचे और कोमल टहनियों पर झुंड बनाकर रस चूसते हैं। उनकी चिपचिपी मिठास पर काली कालिख जैसी फफूंद उग सकती है।",
+  "Hindi_Treatment": "बहुत अधिक प्रभावित पौधों को हटाएँ ताकि कीट का फैलाव कम हो।"
+ },
+ "EGG-0223": {
+  "Symptoms": "Seedlings can topple where the stem is girdled. Leaves develop grey-to-brown spots; fruit develops sunken spots that merge into soft rot and may dry into black mummies with tiny black structures.",
+  "Lookalike_Disease": "Cercospora leaf spot",
+  "How_To_Distinguish": "Both produce leaf spots. Phomopsis can additionally rot fruit into a dry black mummy with tiny black fruiting structures; Cercospora is described mainly by angular grey-brown leaf spots. Seek laboratory confirmation.",
+  "Temperature_C": "29°C for fungal growth; TNAU reports maximum storage rot at 25°C, not a field threshold.",
+  "Rainfall": "Rain splash spreads the pathogen; rainfall amount not specified.",
+  "Crop_Stage": "Seedling and fruit stages",
+  "Nonchemical_Management": "Remove infected plant material, maintain field sanitation and rotate crops.",
+  "Source_Link": "https://agritech.tnau.ac.in/crop_protection/brinjal_phdiseases_2.html | https://agritech.tnau.ac.in/ta/aas/brinjal.html",
+  "Hindi_Name": "बैंगन का फोमोप्सिस झुलसा और फल सड़न",
+  "Hindi_Symptoms": "नन्हे पौधे का तना जमीन के पास गलकर पौधा गिर सकता है। पत्तियों पर धूसर से भूरे धब्बे बनते हैं। फल पर धँसे धब्बे मिलकर नरम सड़न बनाते हैं; बाद में फल सूखकर काला हो सकता है और उस पर बहुत छोटे काले बिंदु दिख सकते हैं।",
+  "Hindi_Treatment": "रोगी पौधे के हिस्से हटाकर नष्ट करें, खेत साफ रखें और फसल चक्र अपनाएँ।"
+ },
+ "EGG-0237": {
+  "Symptoms": "Nymphs and adults suck sap from leaves, causing pale spots, yellowing and drying. Check for tiny white adults.",
+  "Lookalike_Disease": "Mealybug infestation",
+  "How_To_Distinguish": "Whitefly adults are tiny white insects; mealybugs form white waxy clusters on leaf undersides and shoots. Identify the insect, since both can cause yellowing.",
+  "Nonchemical_Management": "Monitor adults with yellow sticky traps.",
+  "Source_Link": "https://agritech.tnau.ac.in/govt_schemes_services/aas/brinjal_ex.html | https://agritech.tnau.ac.in/crop_protection/tomato/tomato_4.html | https://agritech.tnau.ac.in/ta/aas/brinjal.html",
+  "Hindi_Name": "बैंगन की सफेद मक्खी",
+  "Hindi_Symptoms": "शिशु और वयस्क पत्तियों का रस चूसते हैं। पत्तियों पर हल्के धब्बे पड़ते हैं और वे पीली होकर सूख सकती हैं। छोटी सफेद मक्खियों को देखें।",
+  "Hindi_Treatment": "पीले चिपचिपे फंदों से वयस्क मक्खियों की निगरानी करें।"
+ }
+}

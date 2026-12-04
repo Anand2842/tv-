@@ -1,0 +1,23 @@
+flowchart TB
+  W["Weather: issued IMD forecasts and observations"]
+  S["Satellite: Sentinel-2 canopy time series"]
+  D["Drone: RGB and multispectral; thermal optional"]
+  F["Field records: cultivar, stage, diagnosis, management"]
+  Q["Time-aligned field data: quality, availability, observation age"]
+  W --> Q
+  S --> Q
+  D --> Q
+  F --> Q
+  Q --> E["Weather and epidemiological suitability"]
+  Q --> C["Canopy condition"]
+  Q --> P["Crop-stage susceptibility"]
+  E --> X["Fusion; separate disease and horizon calibrators"]
+  C --> X
+  P --> X
+  X --> L["Leaf blast: symptom onset and severity progression"]
+  X --> N["Neck blast: stage-specific onset and later panicle damage"]
+  L --> O["Field risk maps; forecast window; uncertainty; scouting alerts"]
+  N --> O
+  O --> V["Field verification and diagnostic review"]
+  V -. "New observations; no automatic retraining" .-> F
+  V --> G["Versioned evaluation and release review"]

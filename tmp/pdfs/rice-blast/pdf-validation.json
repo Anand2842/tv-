@@ -1,0 +1,44 @@
+[
+  {
+    "file": "01-literature-review-and-feasibility.pdf",
+    "pages": 7,
+    "bytes": 1731916,
+    "characters_per_page": [
+      3273,
+      4486,
+      4237,
+      2335,
+      2340,
+      3604,
+      4635
+    ]
+  },
+  {
+    "file": "02-research-proposal.pdf",
+    "pages": 7,
+    "bytes": 95814,
+    "characters_per_page": [
+      2538,
+      3831,
+      3763,
+      4355,
+      3884,
+      3675,
+      2395
+    ]
+  },
+  {
+    "file": "03-system-architecture-and-implementation.pdf",
+    "pages": 7,
+    "bytes": 1717064,
+    "characters_per_page": [
+      1210,
+      3429,
+      4177,
+      2153,
+      3016,
+      3356,
+      1588
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+Image count test with link: [ [ 1 ] ]
+Image count test without link: [ [ 0 ] ]
+{"kind":"table","sheet":"Draft queue","address":"A1:G5","rows":5,"cols":7,"values":[["Disease_ID","Crop","Disease_Name","Synonyms","Scientific_Name","Category","Cause"],["ALM-0001","Almond","Almond Red Leaf Blotch","Polystigma, Red Leaf Blotch","Polystigma ochraceum","Fungal",""],["ALM-0002","Almond","Shothole Disease","Wilsonomyces, Shothole","Wilsonomyces carpophilus","Fungal",""],["APP-0003","Apple","Anthracnose Of Apple","","","Fungal",""],["APP-0004","Apple","Aphids","Aphis, Green Apple Aphid","Aphis pomi","",""]]}
+Inspect result written to file: /Users/anand/Documents/New project/outputs/disease_v2/Disease_Intelligence_v2_DRAFT.xlsx.inspect.ndjson
+Exported

@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-29",
+  "type": "Selected primary-source rechecks; not a new exhaustive review",
+  "queries": [
+    "Predicting rice blast disease 0.50 0.40",
+    "Early Detection of Rice Blast Disease yield 2025",
+    "UAV Multispectral Remote Sensing for Rice Leaf Blast 1801",
+    "Early Detection of Rice Leaf Blast 95.9",
+    "Application-oriented deep learning model for early warning of rice blast in Taiwan 87.3",
+    "Development of Two Early Forecasting Models panicle 78.39",
+    "Effects of Protection Time on Infection of Rice Panicle Blast 15 days",
+    "Experimental investigation on disease transmission of rice blast from leaves to necks"
+  ],
+  "references_rechecked": [
+    "R02",
+    "R04",
+    "R05",
+    "R06",
+    "R08",
+    "R18",
+    "R20"
+  ],
+  "note": "Primary URLs and interpretation limits are in revision-source-checks.md. Raw publisher text is not reproduced in this package."
+}

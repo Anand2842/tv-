@@ -1,0 +1,121 @@
+{
+  "COT-0138": {
+    "Symptoms": "Small pale to brown round or irregular leaf spots can develop cracked centres; affected leaves dry and fall. Stems and bolls can also be affected.",
+    "Lookalike_Disease": "Grey mildew of cotton",
+    "How_To_Distinguish": "Grey mildew commonly has vein-bounded pale angular areas with grey powdery growth on the lower leaf surface; Alternaria spots are brown and may have cracked centres. Confirmation may require diagnosis.",
+    "Nonchemical_Management": "Remove infected crop residues and maintain field sanitation.",
+    "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_agridiseases.html | https://agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d4.html",
+    "Hindi_Name": "कपास का अल्टरनेरिया पत्ती धब्बा",
+    "Hindi_Symptoms": "पत्तियों पर हल्के से भूरे गोल या अनियमित धब्बे बनते हैं; उनका बीच का भाग फट सकता है। पत्तियाँ सूखकर गिर सकती हैं। तना और टिंडे भी प्रभावित हो सकते हैं।",
+    "Hindi_Treatment": "खेत साफ रखें और रोगग्रस्त फसल के अवशेष हटा दें।"
+  },
+  "COT-0139": {
+    "Symptoms": "Small soft-bodied aphids cluster on tender shoots and leaf undersides; leaves curl and crinkle. Sticky honeydew may support black sooty mould.",
+    "Lookalike_Disease": "Whitefly infestation",
+    "How_To_Distinguish": "Inspect the insects: aphids are soft-bodied greenish brown or yellowish; adult whiteflies are tiny yellow-bodied insects covered with white wax. Both may leave sooty mould.",
+    "Nonchemical_Management": "Inspect shoots and leaf undersides; yellow sticky traps can be used to monitor winged aphids.",
+    "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_agripest_cotton.html | https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insectpest%20_cotton.html",
+    "Hindi_Name": "कपास का माहू (एफिड)",
+    "Hindi_Symptoms": "कोमल टहनियों और पत्तियों के नीचे छोटे नरम कीट झुंड में रहते हैं। पत्तियाँ मुड़ती और सिकुड़ती हैं। चिपचिपे रस पर काली फफूंदी जम सकती है।",
+    "Hindi_Treatment": "कोमल टहनियों और पत्तियों के नीचे की जाँच करें। पंख वाले माहू की निगरानी के लिए पीले चिपचिपे फंदे लगाएँ।"
+  },
+  "COT-0149": {
+    "Symptoms": "Leaves lose turgor, turn yellow then brown and may drop; wilt can be partial or complete. Splitting the stem reveals brown to black vascular tissue.",
+    "Lookalike_Disease": "Cotton root rot",
+    "How_To_Distinguish": "Fusarium wilt often shows darkened vascular tissue in a split stem; root rot commonly causes shredded root bark and plants that pull out easily. Field symptoms alone do not confirm the cause.",
+    "Crop_Stage": "Seedling through mature crop",
+    "Nonchemical_Management": "Use locally suitable resistant varieties, improve drainage, rotate crops and remove infected crop debris.",
+    "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_agridiseases.html",
+    "Hindi_Name": "कपास का फ्यूजेरियम उकठा",
+    "Hindi_Symptoms": "पत्तियाँ मुरझाकर पीली और फिर भूरी हो सकती हैं तथा गिर सकती हैं। तना चीरने पर भीतर की पानी ले जाने वाली नलियाँ भूरी या काली दिखती हैं।",
+    "Hindi_Treatment": "अपने क्षेत्र के लिए उपयुक्त प्रतिरोधी किस्म लें, जल निकासी ठीक रखें, फसल चक्र अपनाएँ और रोगी फसल के अवशेष हटाएँ।"
+  },
+  "COT-0150": {
+    "Symptoms": "Pale translucent angular patches bounded by veins appear on leaves; grey powdery growth develops on the underside, sometimes reaching the upper surface. Leaves may yellow and fall.",
+    "Lookalike_Disease": "Alternaria leaf spot",
+    "How_To_Distinguish": "Grey mildew has grey powdery growth beneath vein-bounded patches; Alternaria has pale-to-brown spots that can crack at the centre. Seek diagnosis where symptoms overlap.",
+    "Temperature_C": "20–30 °C reported as favorable in Tamil Nadu; not a diagnostic threshold",
+    "Relative_Humidity": "Wet, humid conditions; numerical range not specified",
+    "Rainfall": "Intermittent north-east monsoon rain reported; amount not specified",
+    "Crop_Stage": "Often approaching maturity",
+    "Nonchemical_Management": "Remove infected crop residues and self-sown cotton plants, avoid excess nitrogen, and use suitable spacing.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d4.html | https://agritech.tnau.ac.in/org_farm/orgfarm_agridiseases.html",
+    "Hindi_Name": "कपास का धूसर फफूंद रोग (ग्रे मिल्ड्यू)",
+    "Hindi_Symptoms": "पत्ती की नसों के बीच हल्के कोणदार धब्बे और नीचे की सतह पर धूसर चूर्ण जैसी परत दिखती है। पत्तियाँ पीली होकर गिर सकती हैं।",
+    "Hindi_Treatment": "रोगी फसल के अवशेष और अपने आप उगे कपास के पौधे हटाएँ। अधिक नाइट्रोजन देने से बचें और पौधों के बीच उचित दूरी रखें।"
+  },
+  "COT-0151": {
+    "Symptoms": "Round holes in bolls with granular droppings outside; the caterpillar may feed with its head inside the boll and the rest of its body outside.",
+    "Lookalike_Disease": "Pink bollworm",
+    "How_To_Distinguish": "Helicoverpa may leave a conspicuous round bore hole and visible larva outside; pink bollworm larvae feed inside bolls and seeds, and flowers may form rosettes. Open affected bolls to inspect.",
+    "Crop_Stage": "Fruiting and boll development",
+    "Nonchemical_Management": "Monitor moth activity with pheromone traps; collect damaged fruiting parts and larger caterpillars.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insectpest%20_cotton.html | https://agritech.tnau.ac.in/crop_protection/crop_prot_ipm_cotton.html",
+    "Hindi_Name": "कपास की अमेरिकी सुंडी (हेलिकोवर्पा)",
+    "Hindi_Symptoms": "टिंडों में गोल छेद और उनके बाहर दानेदार मल दिख सकता है। सुंडी सिर टिंडे के अंदर रखकर खाती है और शरीर का बाकी हिस्सा बाहर दिख सकता है।",
+    "Hindi_Treatment": "निगरानी के लिए फेरोमोन फंदे लगाएँ; क्षतिग्रस्त फलदार भाग और बड़ी सुंडियाँ चुनकर नष्ट करें।"
+  },
+  "COT-0159": {
+    "Symptoms": "Infested shoots become bushy and distorted, leaves curl or bunch, and plants may be stunted. Mealybug honeydew can support black sooty mould; inspect for wax-covered insects.",
+    "Lookalike_Disease": "Cotton aphid",
+    "How_To_Distinguish": "Look for wax-covered mealybugs on affected parts; aphids are small soft-bodied insects often clustered on tender shoots and leaf undersides. Both can cause sooty mould.",
+    "Crop_Stage": "Vegetative and reproductive stages",
+    "Nonchemical_Management": "Remove and destroy infested plant parts and alternate weed hosts; conserve natural enemies.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_16.html | https://agritech.tnau.ac.in/org_farm/orgfarm_agripest_cotton.html",
+    "Hindi_Name": "कपास का मिलीबग (सफेद रूई जैसा कीट)",
+    "Hindi_Symptoms": "टहनियाँ झाड़ीनुमा और टेढ़ी हो सकती हैं, पत्तियाँ सिकुड़कर गुच्छा बनाती हैं और पौधे छोटे रह सकते हैं। सफेद मोम से ढके कीट तथा उनके चिपचिपे रस पर काली परत दिख सकती है।",
+    "Hindi_Treatment": "कीट लगे भागों और आसपास के वैकल्पिक खरपतवारों को हटाकर नष्ट करें। मित्र कीटों को बचाएँ।"
+  },
+  "COT-0163": {
+    "Symptoms": "Flowers may remain twisted into rosettes; larvae feed inside bolls and seed kernels. Lint can discolor and adjacent seeds may be joined by larval feeding.",
+    "Lookalike_Disease": "Helicoverpa bollworm",
+    "How_To_Distinguish": "Pink bollworm feeds hidden inside seeds and can cause rosette flowers; Helicoverpa can leave a visible large round hole, droppings, and a larva partly outside the boll.",
+    "Crop_Stage": "Flowering and boll formation",
+    "Nonchemical_Management": "Monitor with pink bollworm pheromone traps; collect damaged fruiting parts and terminate the crop at maturity without ratooning.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insectpest%20_cotton.html | https://agritech.tnau.ac.in/crop_protection/crop_prot_ipm_cotton.html",
+    "Hindi_Name": "कपास की गुलाबी सुंडी",
+    "Hindi_Symptoms": "फूल मुड़कर गुलाब जैसे बंद रह सकते हैं। सुंडी टिंडे के अंदर बीज खाती है; रुई का रंग बिगड़ सकता है और दो पास के बीज जुड़े दिख सकते हैं।",
+    "Hindi_Treatment": "गुलाबी सुंडी के फेरोमोन फंदों से निगरानी करें, क्षतिग्रस्त फलदार भाग नष्ट करें और फसल पकने पर समाप्त करें; उसी पौधे से दोबारा फसल न लें।"
+  },
+  "COT-0169": {
+    "Symptoms": "Feeding scars produce silvery or brown spots and shiny white patches; leaves may wrinkle and curl upward. Thrips are tiny slender insects.",
+    "Lookalike_Disease": "Aphid infestation",
+    "How_To_Distinguish": "Thrips are slender and their feeding leaves silvery scars; aphids are soft-bodied, often clustered, and can leave sticky honeydew and sooty mould.",
+    "Nonchemical_Management": "Inspect leaves for thrips; avoid planting cotton close to onion fields and avoid late sowing where locally advised.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_12.html | https://agritech.tnau.ac.in/org_farm/orgfarm_agripest_cotton.html",
+    "Hindi_Name": "कपास का थ्रिप्स (चुरड़ा)",
+    "Hindi_Symptoms": "पत्तियों पर चाँदी जैसे चमकीले या भूरे धब्बे बनते हैं। पत्तियाँ सिकुड़कर ऊपर की ओर मुड़ सकती हैं। कीट बहुत छोटे और पतले होते हैं।",
+    "Hindi_Treatment": "पत्तियों की नियमित जाँच करें। कपास को प्याज के खेत के पास लगाने और स्थानीय सलाह के अनुसार देर से बुवाई करने से बचें।"
+  },
+  "COT-0174": {
+    "Symptoms": "Leaves develop yellow patches that may merge; severe attack can cause leaf drop, sooty mould, shedding of buds and bolls, and poor boll opening. Small white-coated adults are visible on leaves.",
+    "Lookalike_Disease": "Cotton aphid",
+    "How_To_Distinguish": "Adult whiteflies have yellow bodies coated with white wax; aphids are small soft-bodied greenish brown insects, often in clusters. Both can produce sooty mould.",
+    "Nonchemical_Management": "Monitor using yellow sticky traps; remove and destroy heavily infested leaves and use crop rotation with non-preferred crops where locally suitable.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insectpest%20_cotton.html | https://agritech.tnau.ac.in/crop_protection/crop_prot_ipm_cotton.html",
+    "Hindi_Name": "कपास की सफेद मक्खी",
+    "Hindi_Symptoms": "पत्तियाँ जगह-जगह पीली पड़ती हैं और गंभीर प्रकोप में गिर सकती हैं। काली परत, कलियों और टिंडों का गिरना भी दिख सकता है। पत्तियों पर छोटे सफेद परत वाले कीट देखें।",
+    "Hindi_Treatment": "पीले चिपचिपे फंदों से निगरानी करें; बहुत अधिक कीट लगी पत्तियाँ हटाकर नष्ट करें और स्थानीय सलाह के अनुसार फसल चक्र अपनाएँ।"
+  },
+  "COT-0170": {
+    "Symptoms": "Young caterpillars feed together and scrape leaf tissue, giving leaves a skeletal appearance; golden-brown egg masses and groups of early larvae may be visible.",
+    "Lookalike_Disease": "Cotton leaf roller",
+    "How_To_Distinguish": "Tobacco caterpillars can occur in groups of early larvae and skeletonise leaves; leaf roller larvae form trumpet-like leaves fastened with silk. Inspect larvae to confirm.",
+    "Nonchemical_Management": "Collect and destroy egg masses and groups of young larvae; hand-pick larger caterpillars and use pheromone traps for monitoring.",
+    "Source_Link": "https://agritech.tnau.ac.in/org_farm/orgfarm_agripest_cotton.html | https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_7.html | https://agritech.tnau.ac.in/crop_protection/castor/crop_prot_crop_insect_oil_castor_9.html",
+    "Hindi_Name": "कपास की तंबाकू सुंडी",
+    "Hindi_Symptoms": "छोटी सुंडियाँ झुंड में पत्तियों का हरा भाग खाती हैं, जिससे पत्ती जाली जैसी रह सकती है। सुनहरे भूरे अंडों के गुच्छे और छोटी सुंडियों के झुंड देखें।",
+    "Hindi_Treatment": "अंडों के गुच्छे और छोटी सुंडियों के झुंड चुनकर नष्ट करें। बड़ी सुंडियाँ हाथ से चुनें और निगरानी के लिए फेरोमोन फंदे लगाएँ।"
+  },
+  "COT-0172": {
+    "Symptoms": "Yellow spots develop into purple dead spots with yellow margins; dead streaks may occur on leaf stalks. Bud and flower production can fall, and squares may dry in severe infections.",
+    "Lookalike_Disease": "Alternaria leaf spot",
+    "How_To_Distinguish": "Tobacco streak may show purple dead spots with yellow halos and streaks on leaf stalks; Alternaria leaf spots are pale to brown and may have cracked centres. A laboratory test is needed to confirm virus.",
+    "Relative_Humidity": "High humidity and leaf wetness reported; numerical range not specified",
+    "Nonchemical_Management": "No cure for infected plants. Monitor thrips, remove infected plants and weed hosts, and use a locally suitable resistant variety where available; confirm variety choice with the local agricultural adviser.",
+    "Source_Link": "https://agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d10.html | https://agritech.tnau.ac.in/agriculture/CT%20Suraksha.html | https://agritech.tnau.ac.in/org_farm/orgfarm_agridiseases.html",
+    "Hindi_Name": "कपास का तंबाकू स्ट्रीक वायरस रोग",
+    "Hindi_Symptoms": "पत्तियों के पीले धब्बे बाद में पीले घेरे वाले बैंगनी मरे हुए धब्बों में बदलते हैं। पत्ती की डंडी पर सूखी धारियाँ और गंभीर दशा में कलियों का सूखना दिख सकता है।",
+    "Hindi_Treatment": "रोगी पौधे का इलाज नहीं है। थ्रिप्स की निगरानी करें, रोगी पौधे और रोग फैलाने वाले खरपतवार हटाएँ। जहाँ उपलब्ध हो, स्थानीय सलाह से प्रतिरोधी किस्म चुनें।"
+  }
+}
